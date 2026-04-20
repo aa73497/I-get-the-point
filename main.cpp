@@ -11,5 +11,7 @@ Point p1 (3.2, 9.8);
     cout << "Equal points: " << (p1 == p2) << endl;
     cout << "Not equal points: " << (p1 != p2) << endl;
     cout << "Midpoint: " << (p1/p2) << endl;
-
+    cout << p1 * 2 << endl;
+    cout << p1 * 2.0 << endl;
+    cout << p1 * -3 << endl;
 }

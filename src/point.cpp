@@ -25,6 +25,10 @@ Point Point::operator/(const Point & other) const {
     return Point((x+other.x)/other.y , (y+other.y)/other.x );
 }
 
+Point Point::operator*(double constant) const {
+    return Point(x*constant, y*constant);
+}
+
 ostream& operator<<(ostream & out, const Point & p) {
      out << "(" <<p.x << ", " << p.y << ")";
     return out;
